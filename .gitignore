@@ -1,0 +1,12 @@
+# Secrets, local files and user data
+.env
+.env.*
+*.key
+*credentials*.json
+.ipynb_checkpoints/
+data/
+*reviews_cleaned.csv
+*reviews_with_sentiment.csv
+name_entities.csv
+*_raw.csv
+__pycache__/
